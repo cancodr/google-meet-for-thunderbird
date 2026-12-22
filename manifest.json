@@ -16,8 +16,20 @@
     "https://oauth2.googleapis.com/*"
   ],
 
+  "experiment_apis": {
+    "meetEditor": {
+      "schema": "calendar/schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["meetEditor"]],
+        "script": "calendar/api.js"
+      }
+    }
+  },
+
   "background": {
     "scripts": [
+      "calendar/start.js",
       "config.js",
       "background.js"
     ]
