@@ -16,6 +16,22 @@ Schedule Google Meet meetings directly from Mozilla Thunderbird — right-click 
 - **Notification settings** — email and popup reminders, configurable per event
 - **Free & open source** — no subscription, no tracking, no ads
 
+## Add Meet to a Thunderbird event (tested on Thunderbird 153 ESR)
+
+Open or reopen a writable **event** after enabling the add-on. Click **Add Google Meet**
+under Location. Sign in to the intended Google account in the Thunderbird tab if
+needed. Once Meet redirects to a meeting URL the tab closes and the canonical
+link is appended to Location. Save and send normally in Thunderbird. No second
+Google Calendar event is created. This works independently of the email scheduler's
+OAuth configuration. Creating a Meet room does not grant invitees automatic admission.
+
+Close the Meet tab to cancel. If the redirect does not complete within five minutes,
+copy the link manually. Cancelling the event does not revoke a room already created.
+This feature uses a privileged Thunderbird Experiment (full access warning) because
+the native event editor has no standard extension button API. Internal editor markup
+may differ across Thunderbird releases. Run `node --test tests/editor.test.js` for
+the URL and location tests.
+
 ## Installation
 
 Install from the [Thunderbird Add-ons store](https://addons.thunderbird.net) *(link coming soon)*, or load it manually:

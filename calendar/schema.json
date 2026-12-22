@@ -1,0 +1,4 @@
+[{
+  "namespace": "meetEditor",
+  "functions": [{"name": "register", "type": "function", "async": true, "parameters": []}]
+}]
